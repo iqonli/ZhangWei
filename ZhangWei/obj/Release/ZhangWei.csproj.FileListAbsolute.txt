@@ -1,0 +1,11 @@
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\bin\Release\ZhangWei.exe.config
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\bin\Release\ZhangWei.exe
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\bin\Release\ZhangWei.pdb
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.csproj.AssemblyReference.cache
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.Form1.resources
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.Properties.Resources.resources
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.csproj.GenerateResource.cache
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.csproj.CoreCompileInputs.cache
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.exe
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.pdb
+C:\Users\PerryDing\Desktop\iqonli\ZhangWei\ZhangWei\ZhangWei\obj\Release\ZhangWei.exe.config
